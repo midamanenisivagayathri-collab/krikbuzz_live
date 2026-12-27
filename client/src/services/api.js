@@ -1,6 +1,8 @@
 import axios from 'axios';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.PROD ? 'https://krikbuzz-live-wf9r.onrender.com/api' : '/api');
 
 export const TOKEN_KEY = 'krikbuzz_auth_token';
 export const USER_KEY = 'krikbuzz_auth_user';

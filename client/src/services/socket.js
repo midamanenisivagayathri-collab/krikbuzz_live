@@ -1,6 +1,8 @@
 import { io } from 'socket.io-client';
 
-const WS_BASE_URL = import.meta.env.VITE_WS_URL || undefined;
+const WS_BASE_URL =
+  import.meta.env.VITE_WS_URL ||
+  (import.meta.env.PROD ? 'https://krikbuzz-live-wf9r.onrender.com' : undefined);
 
 /**
  * Create a Socket.IO client targeting the required /ws endpoint.
